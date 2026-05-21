@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Use Case Diagram - Marketplace Digital Service</title>
+<style>
+  body { font-family: 'Times New Roman', Times, serif; background:#ffffff; color:#000000; margin:0; padding:32px 24px; }
+  .wrap { max-width:1320px; margin:0 auto; }
+  h1 { text-align:center; font-size:22px; font-weight:bold; margin:0 0 4px; }
+  .sub { text-align:center; font-size:15px; margin:0 0 24px; color:#222; }
+  svg { display:block; width:100%; height:auto; border:1px solid #000; background:#fff; }
+  .legend, .actors { font-size:15px; line-height:1.6; }
+  .legend { margin-top:24px; border:1px solid #000; padding:14px 18px; }
+  .legend h2, .actors h2 { font-size:16px; font-weight:bold; margin:0 0 8px; }
+  table { width:100%; border-collapse:collapse; margin-top:18px; font-size:14px; }
+  th, td { border:1px solid #000; padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#eee; }
+  .center { text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Use Case Diagram</h1>
+  <p class="sub">Sistem Marketplace Digital Service</p>
+
+  <svg viewBox="0 0 1300 920" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Use Case Diagram Marketplace Digital Service">
+    <defs>
+      <marker id="open" markerWidth="14" markerHeight="14" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+        <path d="M2,1.5 L9,5 L2,8.5" fill="none" stroke="#000" stroke-width="1.2"/>
+      </marker>
+    </defs>
+
+    <!-- ===== System Boundary ===== -->
+    <rect x="280" y="70" width="720" height="810" fill="none" stroke="#000" stroke-width="1.5"/>
+    <text x="640" y="100" text-anchor="middle" font-family="'Times New Roman',serif" font-size="18" font-weight="bold">Sistem Marketplace Digital Service</text>
+
+    <!-- ===== Association lines (drawn first, behind ovals) ===== -->
+    <g stroke="#8a8a8a" stroke-width="1" fill="none">
+      <!-- Pelanggan (Customer) from ~(118,430) -->
+      <line x1="118" y1="430" x2="328" y2="165"/>
+      <line x1="118" y1="430" x2="328" y2="285"/>
+      <line x1="118" y1="430" x2="328" y2="405"/>
+      <line x1="118" y1="430" x2="328" y2="525"/>
+      <line x1="118" y1="430" x2="328" y2="645"/>
+      <line x1="118" y1="430" x2="328" y2="765"/>
+      <line x1="118" y1="430" x2="558" y2="165"/>
+      <line x1="118" y1="430" x2="558" y2="285"/>
+      <line x1="118" y1="430" x2="558" y2="405"/>
+      <line x1="118" y1="430" x2="558" y2="645"/>
+      <line x1="118" y1="430" x2="558" y2="765"/>
+      <!-- Penyedia Jasa (Provider) from ~(1183,184) -->
+      <line x1="1183" y1="184" x2="722" y2="165"/>
+      <line x1="1183" y1="184" x2="722" y2="285"/>
+      <line x1="1183" y1="184" x2="722" y2="405"/>
+      <line x1="1183" y1="184" x2="722" y2="765"/>
+      <line x1="1183" y1="184" x2="952" y2="165"/>
+      <line x1="1183" y1="184" x2="952" y2="285"/>
+      <!-- Admin from ~(1183,474) -->
+      <line x1="1183" y1="474" x2="722" y2="285"/>
+      <line x1="1183" y1="474" x2="952" y2="405"/>
+      <line x1="1183" y1="474" x2="952" y2="525"/>
+      <line x1="1183" y1="474" x2="952" y2="645"/>
+      <line x1="1183" y1="474" x2="952" y2="765"/>
+      <!-- Payment Gateway from ~(1183,744) -->
+      <line x1="1183" y1="744" x2="492" y2="525"/>
+      <line x1="1183" y1="744" x2="722" y2="525"/>
+      <line x1="1183" y1="744" x2="952" y2="405"/>
+    </g>
+
+    <!-- ===== Use Case Ovals ===== -->
+    <g font-family="'Times New Roman',serif" font-size="13" text-anchor="middle">
+      <!-- Column A : cx=410 -->
+      <ellipse cx="410" cy="165" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="410" y="165" dominant-baseline="central">Cari Layanan</text>
+
+      <ellipse cx="410" cy="285" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="410" y="277" dominant-baseline="central">Lihat Detail</text>
+      <text x="410" y="295" dominant-baseline="central">Layanan</text>
+
+      <ellipse cx="410" cy="405" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="410" y="397" dominant-baseline="central">Kirim Permintaan</text>
+      <text x="410" y="415" dominant-baseline="central">Layanan</text>
+
+      <ellipse cx="410" cy="525" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="410" y="517" dominant-baseline="central">Melakukan</text>
+      <text x="410" y="535" dominant-baseline="central">Pembayaran</text>
+
+      <ellipse cx="410" cy="645" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="410" y="637" dominant-baseline="central">Konfirmasi</text>
+      <text x="410" y="655" dominant-baseline="central">Penyelesaian</text>
+
+      <ellipse cx="410" cy="765" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="410" y="757" dominant-baseline="central">Beri Rating</text>
+      <text x="410" y="775" dominant-baseline="central">&amp; Review</text>
+
+      <!-- Column B : cx=640 -->
+      <ellipse cx="640" cy="165" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="640" y="165" dominant-baseline="central">Registrasi Akun</text>
+
+      <ellipse cx="640" cy="285" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="640" y="285" dominant-baseline="central">Login</text>
+
+      <ellipse cx="640" cy="405" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="640" y="405" dominant-baseline="central">Kelola Profil</text>
+
+      <ellipse cx="640" cy="525" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="640" y="517" dominant-baseline="central">Tahan Dana</text>
+      <text x="640" y="535" dominant-baseline="central">(Escrow)</text>
+
+      <ellipse cx="640" cy="645" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="640" y="645" dominant-baseline="central">Batalkan Pesanan</text>
+
+      <ellipse cx="640" cy="765" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="640" y="765" dominant-baseline="central">Laporkan Sengketa</text>
+
+      <!-- Column C : cx=870 -->
+      <ellipse cx="870" cy="165" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="870" y="157" dominant-baseline="central">Buat Listing</text>
+      <text x="870" y="175" dominant-baseline="central">Layanan</text>
+
+      <ellipse cx="870" cy="285" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="870" y="277" dominant-baseline="central">Terima / Tolak</text>
+      <text x="870" y="295" dominant-baseline="central">Permintaan</text>
+
+      <ellipse cx="870" cy="405" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="870" y="397" dominant-baseline="central">Teruskan</text>
+      <text x="870" y="415" dominant-baseline="central">Pembayaran</text>
+
+      <ellipse cx="870" cy="525" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="870" y="517" dominant-baseline="central">Selesaikan</text>
+      <text x="870" y="535" dominant-baseline="central">Sengketa</text>
+
+      <ellipse cx="870" cy="645" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="870" y="645" dominant-baseline="central">Pantau Transaksi</text>
+
+      <ellipse cx="870" cy="765" rx="82" ry="30" fill="#fff" stroke="#000" stroke-width="1.3"/>
+      <text x="870" y="757" dominant-baseline="central">Deteksi</text>
+      <text x="870" y="775" dominant-baseline="central">Rating Palsu</text>
+    </g>
+
+    <!-- ===== Include / Extend (dashed, on top) ===== -->
+    <g stroke="#000" stroke-width="1.2" fill="none" stroke-dasharray="6 4">
+      <!-- include: Melakukan Pembayaran --> Tahan Dana -->
+      <line x1="492" y1="525" x2="556" y2="525" marker-end="url(#open)"/>
+      <!-- include: Beri Rating --> Konfirmasi Penyelesaian -->
+      <line x1="410" y1="735" x2="410" y2="677" marker-end="url(#open)"/>
+      <!-- include: Kirim Permintaan --> Login -->
+      <line x1="486" y1="392" x2="566" y2="303" marker-end="url(#open)"/>
+      <!-- extend: Batalkan Pesanan --> Kirim Permintaan -->
+      <line x1="558" y1="640" x2="452" y2="430" marker-end="url(#open)"/>
+      <!-- extend: Laporkan Sengketa --> Konfirmasi Penyelesaian -->
+      <line x1="558" y1="760" x2="452" y2="668" marker-end="url(#open)"/>
+    </g>
+    <g font-family="'Times New Roman',serif" font-size="12" font-style="italic" text-anchor="middle" fill="#000">
+      <text x="524" y="514">&#171;include&#187;</text>
+      <text x="462" y="708">&#171;include&#187;</text>
+      <text x="556" y="338">&#171;include&#187;</text>
+      <text x="520" y="548">&#171;extend&#187;</text>
+      <text x="520" y="726">&#171;extend&#187;</text>
+    </g>
+
+    <!-- ===== Actors (stick figures) ===== -->
+    <g stroke="#000" stroke-width="1.4" fill="none">
+      <!-- Pelanggan (Customer) : x=95, head cy=400 -->
+      <circle cx="95" cy="400" r="14" fill="#fff"/>
+      <line x1="95" y1="414" x2="95" y2="462"/>
+      <line x1="73" y1="434" x2="117" y2="434"/>
+      <line x1="95" y1="462" x2="77" y2="492"/>
+      <line x1="95" y1="462" x2="113" y2="492"/>
+      <!-- Penyedia Jasa : x=1205, head cy=150 -->
+      <circle cx="1205" cy="150" r="14" fill="#fff"/>
+      <line x1="1205" y1="164" x2="1205" y2="212"/>
+      <line x1="1183" y1="184" x2="1227" y2="184"/>
+      <line x1="1205" y1="212" x2="1187" y2="242"/>
+      <line x1="1205" y1="212" x2="1223" y2="242"/>
+      <!-- Admin : x=1205, head cy=440 -->
+      <circle cx="1205" cy="440" r="14" fill="#fff"/>
+      <line x1="1205" y1="454" x2="1205" y2="502"/>
+      <line x1="1183" y1="474" x2="1227" y2="474"/>
+      <line x1="1205" y1="502" x2="1187" y2="532"/>
+      <line x1="1205" y1="502" x2="1223" y2="532"/>
+      <!-- Payment Gateway : x=1205, head cy=710 -->
+      <circle cx="1205" cy="710" r="14" fill="#fff"/>
+      <line x1="1205" y1="724" x2="1205" y2="772"/>
+      <line x1="1183" y1="744" x2="1227" y2="744"/>
+      <line x1="1205" y1="772" x2="1187" y2="802"/>
+      <line x1="1205" y1="772" x2="1223" y2="802"/>
+    </g>
+    <g font-family="'Times New Roman',serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">
+      <text x="95" y="512">Pelanggan</text>
+      <text x="95" y="530" font-weight="normal" font-size="13">(Customer)</text>
+
+      <text x="1205" y="262">Penyedia Jasa</text>
+      <text x="1205" y="280" font-weight="normal" font-size="13">(Service Provider)</text>
+
+      <text x="1205" y="552">Admin /</text>
+      <text x="1205" y="570">Tim Operasional</text>
+
+      <text x="1205" y="822">Payment Gateway</text>
+      <text x="1205" y="840" font-weight="normal" font-size="12" font-style="italic">&#171;external system&#187;</text>
+    </g>
+  </svg>
+
+  <div class="legend">
+    <h2>Keterangan Notasi</h2>
+    Garis lurus = asosiasi (interaksi aktor &harr; use case). &nbsp;&nbsp;
+    Garis putus-putus berpanah <i>&#171;include&#187;</i> = use case dasar selalu memanggil use case lain. &nbsp;&nbsp;
+    Garis putus-putus berpanah <i>&#171;extend&#187;</i> = perilaku tambahan yang dijalankan pada kondisi tertentu. &nbsp;&nbsp;
+    Persegi panjang besar = batas sistem (system boundary).
+  </div>
+
+  <div class="actors">
+    <h2 style="margin-top:24px;">Aktor Utama dan Use Case</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%;">Aktor</th>
+          <th>Use Case yang Berinteraksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Pelanggan (Customer)</td>
+          <td>Registrasi Akun, Login, Kelola Profil, Cari Layanan, Lihat Detail Layanan, Kirim Permintaan Layanan, Melakukan Pembayaran, Konfirmasi Penyelesaian, Beri Rating &amp; Review, Batalkan Pesanan, Laporkan Sengketa</td>
+        </tr>
+        <tr>
+          <td>Penyedia Jasa (Service Provider)</td>
+          <td>Registrasi Akun, Login, Kelola Profil, Buat Listing Layanan, Terima / Tolak Permintaan, Laporkan Sengketa</td>
+        </tr>
+        <tr>
+          <td>Admin / Tim Operasional</td>
+          <td>Login, Teruskan Pembayaran, Selesaikan Sengketa, Pantau Transaksi, Deteksi Rating Palsu</td>
+        </tr>
+        <tr>
+          <td>Payment Gateway (external system)</td>
+          <td>Melakukan Pembayaran, Tahan Dana (Escrow), Teruskan Pembayaran</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 style="margin-top:24px;">Relasi &#171;include&#187; dan &#171;extend&#187;</h2>
+    <table>
+      <thead>
+        <tr><th style="width:18%;">Relasi</th><th>Keterangan</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&#171;include&#187;</td><td>Melakukan Pembayaran &rarr; Tahan Dana (Escrow): setiap pembayaran selalu menahan dana di escrow.</td></tr>
+        <tr><td>&#171;include&#187;</td><td>Kirim Permintaan Layanan &rarr; Login: pengguna wajib login sebelum mengirim permintaan.</td></tr>
+        <tr><td>&#171;include&#187;</td><td>Beri Rating &amp; Review &rarr; Konfirmasi Penyelesaian: rating hanya dapat diberikan setelah layanan dikonfirmasi selesai.</td></tr>
+        <tr><td>&#171;extend&#187;</td><td>Batalkan Pesanan &rarr; Kirim Permintaan Layanan: pembatalan hanya terjadi pada kondisi tertentu (sebelum layanan dimulai).</td></tr>
+        <tr><td>&#171;extend&#187;</td><td>Laporkan Sengketa &rarr; Konfirmasi Penyelesaian: pelaporan sengketa muncul jika terjadi ketidaksesuaian saat penyelesaian.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
